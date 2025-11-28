@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">WiMe</string>
+    <string name="splash_message">The first launch of APK may take time\n\nBe Aware of Fake APK\'s circulating around us\n\nBrowse Us to Reach Us</string>
+    <string name="loading_text">Loading...</string>
 </resources>

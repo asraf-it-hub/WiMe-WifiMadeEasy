@@ -86,7 +86,7 @@ public class NetworkMonitor {
     private void checkWifiConnection() {
         String ssid = getCurrentSSID();
         if (ssid != null && !ssid.equals("<unknown ssid>")) {
-            if (listener != null && (ssid.contains("VIT-AP") || ssid.contains("vitap"))) {
+            if (listener != null && (ssid.contains("VIT-AP") || ssid.contains("vitap") || ssid.contains("172.18.10"))) {
                 listener.onWifiConnected(ssid);
             }
         }
@@ -114,6 +114,11 @@ public class NetworkMonitor {
 
     public boolean isOnCollegeWifi() {
         String ssid = getCurrentSSID();
-        return ssid != null && (ssid.contains("VIT-AP") || ssid.contains("vitap"));
+        return ssid != null && (ssid.contains("VIT-AP") || ssid.contains("vitap") || ssid.contains("172.18.10"));
+    }
+
+    public boolean isOnNewWifi() {
+        String ssid = getCurrentSSID();
+        return ssid != null && ssid.contains("172.18.10"); // This may need adjustment based on actual network
     }
 }

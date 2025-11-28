@@ -102,6 +102,10 @@ google-services.json
 # Android Studio generated files
 /*/build/
 !/app/build.gradle
+!/app/src/
+!/gradle/
+!/gradlew
+!/gradlew.bat
 
 # Local configuration file (sdk path, etc)
 local.properties
@@ -128,3 +132,13 @@ app/build/
 
 # Wrapper jars that should be committed
 !/gradle/wrapper/
+!/gradle/wrapper/gradle-wrapper.properties
+!/gradle/wrapper/gradle-wrapper.jar
+
+# Android specific
+app/intermediates/
+app/src/main/assets/
+app/src/main/res/raw/
+
+# Wrapper folder
+gradle/
